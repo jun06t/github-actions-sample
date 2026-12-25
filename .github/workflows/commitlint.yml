@@ -2,6 +2,9 @@ name: Run commitlint on PR
 
 on: [pull_request]
 
+permissions:
+  contents: read
+
 jobs:
   run-commitlint-on-pr:
     runs-on: ubuntu-latest
